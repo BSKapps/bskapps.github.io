@@ -78,6 +78,10 @@
         {
           "type": "paragraph",
           "text": "Turn on the **fader offset** to land cues at -10 dB instead of at unity, so a mixed bag of cues at very different recorded levels all fit under QLab's level cap. If a cue still needs more than the cap allows, the result flags it so you can see where it ran out of room. A clip shorter than 0.4 seconds is too short to measure and keeps its level. The **Reset Levels** button sets the faders of the selected cues back to 0 dB (or -10 dB if the fader offset is on)."
+        },
+        {
+          "type": "paragraph",
+          "text": "Levels sets each cue's fader. QLab's Audio Trim is added on top and only QLab can change it, so set trim to 0 dB before running Levels."
         }
       ]
     },
