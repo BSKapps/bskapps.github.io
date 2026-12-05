@@ -4,7 +4,7 @@
   "web": {
     "pageTitle": "Lab Assistant user guide - BSK Apps",
     "h1": "Lab Assistant user guide",
-    "dateLine": "Updated for version 2.9",
+    "dateLine": "Updated for version 2.10",
     "description": "A how-to guide for Lab Assistant: connecting to QLab, the processing modules (Levels, Routing, Top and Tail, Numbering, Triggers, Colour, Notes), Mint, and Run All.",
     "canonical": "https://bskapps.com/articles/lab-assistant-guide/",
     "ogTitle": "Lab Assistant user guide",
@@ -77,11 +77,11 @@
         },
         {
           "type": "paragraph",
-          "text": "Turn on the **fader offset** to land cues at -10 dB instead of at unity, so a mixed bag of cues at very different recorded levels all fit under QLab's level cap. If a cue still needs more than the cap allows, the result flags it so you can see where it ran out of room. A clip shorter than 0.4 seconds is too short to measure and keeps its level. The **Reset Levels** button sets the faders of the selected cues back to 0 dB (or -10 dB if the fader offset is on)."
+          "text": "Turn on the **fader offset** to land cues at -10 dB instead of at unity, so a mixed bag of cues at very different recorded levels all fit under QLab's level cap. If a cue still needs more than the cap allows, the result flags it so you can see where it ran out of room. A clip shorter than 0.4 seconds is too short to measure and keeps its level. The **Reset Levels** button sets the faders of the selected cues back to 0 dB (or -10 dB if the fader offset is on). The Levels page also shows the show's volume limits, read from the saved show."
         },
         {
           "type": "paragraph",
-          "text": "Levels sets each cue's fader. QLab's Audio Trim is added on top and only QLab can change it, so set trim to 0 dB before running Levels."
+          "text": "Levels sets each cue's fader. QLab's Audio Trim is added on top and only QLab can change it, so set trim to 0 dB in QLab for cues to play at the target. Lab Assistant reads trim from the saved show: the Levels page lists the selected cues that have it set (**Show All** opens the full list when there are more than six), and Results flags them too."
         }
       ]
     },
