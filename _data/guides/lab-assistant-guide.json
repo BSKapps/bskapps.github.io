@@ -81,7 +81,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Levels sets each cue's fader. QLab's Audio Trim is added on top and only QLab can change it, so set trim to 0 dB in QLab for cues to play at the target. Lab Assistant reads trim from the saved show: the Levels page lists the selected cues that have it set (**Show All** opens the full list when there are more than six), and Results flags them too."
+          "text": "Levels sets each cue's fader. QLab's Audio Trim is added on top and only QLab can change it, so set trim to 0 dB in QLab for cues to play at the target. Lab Assistant reads trim from the saved show: the Levels page warns when selected cues have it set (**Show Trimmed Cues** lists them), and Results flags them too."
         }
       ]
     },
