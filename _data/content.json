@@ -19,6 +19,7 @@
         "Turn IPv4 off per adapter to keep it live over IPv6 - clean IPv4 separation for multi-NIC and Dante systems",
         "Network Locations, plus one Edit Services window to reorder, rename, hide and add services",
         "Powerful LAN scanner - see every device, one-click Join to hop onto another subnet",
+        "Listen for IP - plug into a device and see its address the moment it announces itself, even on another subnet",
         "Built-in speed test",
         "Advanced connection diagnostics - bufferbloat (loaded latency) and a live packet-loss monitor",
         "AV network checks - IGMP querier presence, PTP audio clock and clock leader, link speed, duplex, MTU and subnet-overlap warnings",
