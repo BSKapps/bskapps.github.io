@@ -86,7 +86,7 @@
         },
         {
           "type": "paragraph",
-          "text": "**Transfer Function (TF)** is a target relative to a reference level, so 0 dB means \"hit the reference at this frequency\". TF curves can show a tolerance band and have a TF Reference SPL (default 80 dB). **Spectrum / RTA** is an absolute dB SPL target and adds smoothing and weighting options. Switching modes converts the points using the reference level, and converts back exactly."
+          "text": "**Transfer Function (TF)** is a target relative to a reference level, so 0 dB means \"hit the reference at this frequency\". TF curves can show a tolerance band and have a **TF Ref**, the reference level in dB SPL that 0 dB on a TF curve stands for (default 80 dB SPL). **Spectrum / RTA** is an absolute dB SPL target and adds smoothing and weighting options. Switching modes converts the points using the reference level, and converts back exactly."
         }
       ]
     },
@@ -107,7 +107,7 @@
             "**Level** - moves the whole curve up or down (Cmd-up/down, the plus/minus buttons, or Option-up/down with every point selected). Hold Shift with any of these for 0.1 dB steps. The box shows how far you have moved it; type a level and press Return to move it there, or click the round-arrow reset button to go back. Saving keeps the curve at its new level. This is separate from the Offset column in Smaart's Target Curves window, which Target Trace leaves alone.",
             "**Smoothing** (Spectrum only) - Off, 1/12, 1/6, 1/3, 1 octave; a display resolution that does not change your points.",
             "**Weighting** (Spectrum only) - Z (none), A or C; a display-only view that shifts the curve to match how loudness is heard. Flipping back to Z restores the raw shape exactly.",
-            "**TF Reference SPL** (TF only) - 60 to 100 dB, the level TF maps to; type it or use - and +."
+            "**TF Ref** (TF only) - the SPL that 0 dB TF stands for, 60 to 100 dB SPL; type it or use - and +."
           ]
         }
       ]
@@ -173,7 +173,7 @@
         },
         {
           "type": "paragraph",
-          "text": "You can also import a Smaart **ASCII trace export**: open the file, drop it on the graph, or copy a trace in Smaart and paste it with Cmd-V. A trace at SPL levels comes in as a Transfer Function curve placed by your TF Reference. Cmd-C copies the curve on the graph, and Cmd-V pastes it back at the same levels."
+          "text": "You can also import a Smaart **ASCII trace export**: open the file, drop it on the graph, or copy a trace in Smaart and paste it with Cmd-V. A trace at SPL levels comes in as a Transfer Function curve placed by your TF Ref. Cmd-C copies the curve on the graph, and Cmd-V pastes it back at the same levels."
         },
         {
           "type": "paragraph",
@@ -291,7 +291,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Cmd-Z undoes any edit, including loads and preset applies, and Cmd-Shift-Z redoes the last undone edit; text edits bundle into one undo per field. Undo and Redo are in the Edit menu too. Handy keys: D draw, T/S modes, V split, P presets, Cmd-A select all, Delete to remove, Option-arrows to nudge a point, Option-drag to move the graph, Cmd-up/down to shift the whole curve (hold to repeat), Cmd-F to flatten the selected points, Cmd-C to copy the curve. The Help menu has a full Keyboard Shortcuts reference. In Virtual EQ, Cmd-Z and Cmd-Shift-Z undo and redo EQ, Level and Auto EQ setting changes, Cmd-C and Cmd-V copy and paste the EQ, and Cmd-up and Cmd-down step through the saved traces. L holds or releases a live trace in either mode."
+          "text": "Cmd-Z undoes any edit, including loads and preset applies, and Cmd-Shift-Z redoes the last undone edit; text edits bundle into one undo per field. Undo and Redo are in the Edit menu too. Handy keys: D draw, T/S modes, V split, P presets, Cmd-A select all, Delete to remove, Option-arrows to nudge a point, Option-drag to move the graph, Cmd-up/down to shift the whole curve (hold to repeat), Cmd-F to flatten the selected points, Cmd-C to copy the curve. The Help menu has a full Keyboard Shortcuts reference. In Virtual EQ, Cmd-Z and Cmd-Shift-Z undo and redo EQ, Level and Auto EQ setting changes, Cmd-C and Cmd-V copy and paste the EQ, and Cmd-up and Cmd-down step through the saved traces; Cmd-S there switches to the Editor and saves the Editor curve when it has unsaved changes. L holds or releases a live trace in either mode."
         }
       ]
     },
@@ -301,7 +301,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Target Trace is a one-time purchase with two activations. Enter your licence key on first launch. Manage or move the licence from the app menu. Check for Updates and Email Support - which copies a diagnostics report and opens an email to support - are in the same menu."
+          "text": "Target Trace is a one-time purchase with two activations. Enter your licence key on first launch. Manage or move the licence from the app menu. Check for Updates is in the same menu, and Email Support, which copies a diagnostics report and opens an email to support, is in the Help menu."
         }
       ]
     }
