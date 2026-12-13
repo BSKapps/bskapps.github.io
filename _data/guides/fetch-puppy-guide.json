@@ -4,7 +4,7 @@
   "web": {
     "pageTitle": "Fetch Puppy user guide - BSK Apps",
     "h1": "Fetch Puppy user guide",
-    "dateLine": "Updated for version 2.10",
+    "dateLine": "Updated for version 2.11",
     "description": "A how-to guide for Fetch Puppy: the download modes, choosing audio and video formats, the queue, output folders, browser cookies, the download engine and settings.",
     "canonical": "https://bskapps.com/articles/fetch-puppy-guide/",
     "ogTitle": "Fetch Puppy user guide",
@@ -47,7 +47,7 @@
             "**Apple Music** - playlists, albums and songs, no account needed.",
             "**YouTube** - videos, shorts and playlists. If a pasted link is both a video and a playlist, Fetch Puppy asks whether you want just the video or the whole playlist. Dragging one video out of a playlist skips the question and fetches just that video; use the playlist's own link when you want the lot. Channel and page links are refused; open a video or playlist and use its link.",
             "**Social Media** - TikTok, Instagram, X, Facebook, Reddit, Vimeo, Twitch, Dailymotion and Snapchat Spotlight. Public posts download as-is. Some Instagram, Facebook and Vimeo videos need you logged in to them in Firefox, Chrome, Brave or Edge, and so do private or age-restricted posts, except on TikTok, where they cannot be downloaded. Profile links are refused; open the video and copy its link.",
-            "**CSV File** - drop a CSV with Artist and Title columns (or click Choose File); each row is matched and downloaded. To find tracks over 10 minutes, add a Duration column (m:ss) under a header row. The tab clears once the download starts.",
+            "**CSV File** - drop a CSV with Artist and Title columns (or click Choose File); each row is matched and downloaded. Playlist files exported from other apps, with headers such as Track Name and Artist Name, work too. To find tracks over 10 minutes, add a Duration column (m:ss) under a header row. The tab clears once the download starts.",
             "**Search** - type a title, get the top matches with thumbnails, then preview a match right in the app (ad-free, full-length playback with fullscreen) before you download. Live streams are marked Live and can't be previewed or downloaded. Previewed results stay highlighted so you can find your way back to the one you want."
           ]
         }
@@ -69,7 +69,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Each mode has its own **Audio** / **Video** switch and remembers your choice. Audio formats are MP3 320 kbps (default), AAC 256 kbps, WAV, AIFF and FLAC. Video formats are MP4 (best available quality) or MOV (H.264 plus AAC, the more compatible option)."
+          "text": "Each mode has its own **Audio** / **Video** switch and remembers your choice. Audio formats are MP3 320 kbps (default), AAC 256 kbps, WAV, AIFF and FLAC. WAV, AIFF and FLAC are 16-bit 48 kHz. Video formats are MP4 (the most compatible format, up to 1080p from YouTube) or MOV (H.264 plus AAC, the more compatible option)."
         },
         {
           "type": "paragraph",
@@ -158,11 +158,11 @@
             "**Download Engine** - check for and apply download engine updates.",
             "**Spotify API Credentials** - optional Client ID and Secret for private playlists, every track of playlists over 100 tracks (except playlists made by Spotify), and more reliable metadata; stored locally on your Mac (the secret in your keychain), never sent to BSK. For your own private or liked playlists, also add your Spotify account email under User Management in your Spotify developer app, otherwise Spotify denies the login.",
             "**YouTube Browser Cookies** - shows which browser is in use, with setup notes.",
-            "**General** - show the welcome page, and minimise to the menu bar when closed.",
+            "**General** - show the welcome page, and minimize to the menu bar when closed.",
             "**Tips & Shortcuts** - a quick reference for drag-and-drop.",
             "**Download History** - past downloads, with a clear button.",
             "**Support** - Email Support copies a diagnostics report and opens an email to support.",
-            "**License** - activate or deactivate (see below)."
+            "**Licence** - activate or deactivate (see below)."
           ]
         }
       ]
@@ -173,7 +173,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Turn on **Minimise to menu bar** (Settings > General) and closing the window keeps Fetch Puppy running behind a puppy icon in the menu bar. A green dot appears on the icon when a download finishes and clears when you bring the app to the front. You can drop links onto the icon to start a download."
+          "text": "Turn on **Minimize to menu bar when closed** (Settings > General) and closing the window keeps Fetch Puppy running behind a puppy icon in the menu bar. A green dot appears on the icon when a download finishes and clears when you bring the app to the front. You can drop links onto the icon to start a download."
         }
       ]
     },
