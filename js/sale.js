@@ -2,6 +2,7 @@
   var START = Date.UTC(2026, 11, 22, 13, 0, 0);
   var END = Date.UTC(2027, 0, 2, 13, 0, 0);
   var CODE = '26XMASBSK';
+  var SHOW = START - 86400000;
 
   var boxes = document.querySelectorAll('.cyber-strip');
   var side = document.querySelector('.panel-promo');
@@ -63,11 +64,11 @@
 
   function tick() {
     var now = Date.now();
-    var next = now < START ? 'soon' : now < END ? 'live' : 'over';
+    var next = now < SHOW ? 'off' : now < START ? 'soon' : now < END ? 'live' : 'over';
     if (next !== mode) { mode = next; build(mode); }
     if (mode === 'soon') fill('.cyber-clock', left(START - now, true));
     else if (mode === 'live') fill('.cyber-ends', 'Ends in ' + left(END - now, false));
-    else if (timer) { clearInterval(timer); timer = null; }
+    else if (mode === 'over' && timer) { clearInterval(timer); timer = null; }
   }
 
   tick();
