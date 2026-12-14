@@ -1,7 +1,7 @@
 (function () {
-  var START = Date.UTC(2026, 10, 28, 13, 0, 0);
-  var END = Date.UTC(2026, 11, 1, 13, 0, 0);
-  var CODE = 'BSKCYBERMON50';
+  var START = Date.UTC(2026, 11, 22, 13, 0, 0);
+  var END = Date.UTC(2027, 0, 2, 13, 0, 0);
+  var CODE = '26XMASBSK';
 
   var boxes = document.querySelectorAll('.cyber-strip');
   var side = document.querySelector('.panel-promo');
@@ -29,12 +29,12 @@
     for (var i = 0; i < boxes.length; i++) {
       var box = boxes[i];
       if (mode === 'soon') {
-        box.innerHTML = '<div class="cyber-head">CYBER MONDAY SALE STARTS IN</div>' +
+        box.innerHTML = '<div class="cyber-head">CHRISTMAS SALE STARTS IN</div>' +
           '<div class="cyber-clock"></div>' +
-          '<div class="cyber-line">50% off all apps for 3 days' + linkHtml(box) + '</div>';
+          '<div class="cyber-line">25% off all apps, 23 Dec to 2 Jan' + linkHtml(box) + '</div>';
         box.hidden = false;
       } else if (mode === 'live') {
-        box.innerHTML = '<div class="cyber-head">CYBER MONDAY - 50% OFF ALL APPS</div>' +
+        box.innerHTML = '<div class="cyber-head">CHRISTMAS SALE - 25% OFF ALL APPS</div>' +
           '<div class="cyber-line">Use code <span class="cyber-code">' + CODE + '</span> at checkout &middot; <span class="cyber-ends"></span>' + linkHtml(box) + '</div>';
         box.hidden = false;
       } else {
@@ -45,7 +45,7 @@
     if (side) {
       if (mode === 'live') {
         side.setAttribute('href', 'https://bskapps.com/');
-        side.innerHTML = 'Cyber Monday: <b>50% off all BSK apps</b>';
+        side.innerHTML = 'Christmas sale: <b>25% off all BSK apps</b>';
       } else {
         side.setAttribute('href', sideHref);
         side.innerHTML = sideHtml;
