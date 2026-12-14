@@ -98,7 +98,8 @@
           "items": [
             "**Cancel** a running or queued job from its header, or right-click its tab to cancel and remove it.",
             "**Retry**, **Retry Failed (N)** or **Retry Cancelled (N)** appear after a job finishes if there is anything to retry.",
-            "Right-click a track to remove it from the list.",
+            "Right-click a track to remove it from the list, or choose **Download Again As** to get it again in another format, such as the video of a song you saved as audio. It goes where a single link of that kind would: a Spotify song asked for as video lands in the Spotify Videos tab and folder. A song from a CSV list goes to the CSV Tracks or CSV Videos tab and folder. Tracks in a YouTube playlist can only be fetched again with the whole tab.",
+            "Right-click a tab and choose **Download Tab Again As** to get the whole tab again in another format. A playlist, album or CSV list comes back as a new tab, and its files go into that list's folder.",
             "**Open Folder** jumps to the files in Finder, and is there even when the Downloads page is empty."
           ]
         }
